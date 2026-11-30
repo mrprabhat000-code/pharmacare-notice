@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "active_notice": {
+    "text": "",
+    "photoUrl": "",
+    "linkUrl": "",
+    "active": false,
+    "updatedAt": 0,
+    "expiresAt": 0,
+    "websiteUrl": "",
+    "telegramBotTokensEnc": "",
+    "popups": []
+  },
+  "admin_credentials": {
+    "username_hash": "fd7f62c9a5fe3d5df06fafc0f55cba7486ecb0b354e27e7ad0ec0d13095b8d59",
+    "password_hash": "9957c49300de53570f18450fc161025d6bcd5be069c4c0214e76b2643ef9db7f",
+    "updatedAt": 1796018898408
+  }
+}
