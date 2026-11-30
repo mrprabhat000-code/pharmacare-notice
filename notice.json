@@ -1,19 +1,60 @@
 {
   "schema_version": 2,
   "active_notice": {
-    "text": "",
+    "text": "यह ऐप मेडिकल स्टोर को मैनेज करने के लिए है",
     "photoUrl": "",
     "linkUrl": "",
-    "active": false,
-    "updatedAt": 0,
+    "active": true,
+    "updatedAt": 1796019136038,
     "expiresAt": 0,
     "websiteUrl": "",
-    "telegramBotTokensEnc": "",
-    "popups": []
+    "telegramBotTokensEnc": "aVpTQVxXelhBU3QuNS9WEAAQMgRqenVXEitRXywmJxA3OmMpJT87MyJMPwUCZR4PYl5ZQllVdFBGXw8uPAUyITwmB1sFYGMPHQFQBTktDxA2KCQXHh9SBAoUFRpz",
+    "popups": [
+      {
+        "title": "Popup 1",
+        "text": "",
+        "photoUrl": "",
+        "linkUrl": "",
+        "closeTimerSeconds": 3,
+        "active": false
+      },
+      {
+        "title": "Popup 2",
+        "text": "",
+        "photoUrl": "",
+        "linkUrl": "",
+        "closeTimerSeconds": 5,
+        "active": false
+      },
+      {
+        "title": "Popup 3",
+        "text": "",
+        "photoUrl": "",
+        "linkUrl": "",
+        "closeTimerSeconds": 5,
+        "active": false
+      },
+      {
+        "title": "Popup 4",
+        "text": "",
+        "photoUrl": "",
+        "linkUrl": "",
+        "closeTimerSeconds": 5,
+        "active": false
+      },
+      {
+        "title": "Popup 5",
+        "text": "",
+        "photoUrl": "",
+        "linkUrl": "",
+        "closeTimerSeconds": 5,
+        "active": false
+      }
+    ]
   },
   "admin_credentials": {
     "username_hash": "fd7f62c9a5fe3d5df06fafc0f55cba7486ecb0b354e27e7ad0ec0d13095b8d59",
     "password_hash": "9957c49300de53570f18450fc161025d6bcd5be069c4c0214e76b2643ef9db7f",
-    "updatedAt": 1796018898408
+    "updatedAt": 1796019136038
   }
 }
